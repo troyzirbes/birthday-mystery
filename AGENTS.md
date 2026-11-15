@@ -28,3 +28,4 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+- Character data lives in src/data/characters.json (copied verbatim from the brief); portraits map by character name in src/lib/characters.ts — keep names in sync.
