@@ -66,7 +66,7 @@ function Gate({ onUnlock }: { onUnlock: (c: Character) => void }) {
     e.preventDefault();
     const c = findByCode(code);
     if (c) return onUnlock(c);
-    setError(REJECTIONS[Math.floor(Math.random() * REJECTIONS.length)]);
+    setError(REJECTIONS[Math.floor(Math.random() * REJECTIONS.length)] ?? REJECTIONS[0]!);
   };
 
   return (
