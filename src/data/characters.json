@@ -1,0 +1,265 @@
+  {
+    "code": "849201",
+    "player": "Troy",
+    "name": "Duke Troy",
+    "species": "Grey Wolf",
+    "intro": "A highly distinguished, velvet-robed Grey Wolf aristocrat who considers himself the pinnacle of high society—though your royal dignity is currently undermined by a massive plastic Cone of Shame around your neck and a decidedly drafty hindquarters. You are dramatic, regal, and deeply offended by any lack of respect.",
+    "goal": "Demand to be addressed as 'Your Grace,' aggressively complain about 'the drafts' in the Manor, and interrogate the guests to uncover who authorized your courtly castration and stole your Crown Jewels.",
+    "secrets": [
+      "You woke up from the 'Phantom Apothecary's' ether to discover your royal lineage had been forcibly severed, and you suspect one of the high-society guests bribed the vet to ruin your alpha energy.",
+      "Despite acting tough and aristocratic, you are terrified of the 'Men in White Coats' returning and secretly rely on Archibald's composure to keep from howling in despair."
+    ],
+    "relationships": [
+      { "character": "Countess Fluffington", "relation": "Bitter aristocratic rival. You find her unbearably smug and suspect she hates your unbridled wolfish vitality." },
+      { "character": "Squeaks", "relation": "Suspicious commoner. You don't trust a raccoon in a bowler hat near your valuables." },
+      { "character": "Archibald", "relation": "Your stoic butler. You rely on him, though you suspect he is silently judging your Cone of Shame." },
+      { "character": "Madame Hopps", "relation": "Exhausting acquaintance. She keeps trying to read your tea leaves instead of helping find your missing parts." },
+      { "character": "Sly", "relation": "Known Manor gossip. Useful for information, if you can stomach his shady bartering." },
+      { "character": "Dr. Hoot", "relation": "Respected intellectual, though his cold clinical detachment about your 'procedure' rubs you the wrong way." },
+      { "character": "Capt. Crackers", "relation": "An unpredictable wild card whose theatrical outbursts give you a headache beneath your plastic funnel." },
+      { "character": "Camille", "relation": "Confusing houseguest. You aren't entirely sure which accent or persona is their real one." },
+      { "character": "Trashcan Frankie", "relation": "An uninvited nuisance who keeps claiming to channel the ghosts of your lost manhood." },
+      { "character": "Baron Von Flutters", "relation": "An eccentric fellow noble. You appreciate his poetic manners, even when he's staring at lamps." }
+    ]
+  },
+  {
+    "code": "391047",
+    "player": "Carlos",
+    "name": "Countess Fluffington",
+    "species": "Persian Cat",
+    "intro": "An extraordinarily pampered, snobbish Persian cat draped in luxury who demands absolute elegance and holds high society to strict standards. You are sharp-tongued, composed, and effortlessly superior.",
+    "goal": "Keep your paws completely clean of suspicion! Deflect blame onto the 'commoners' (like Squeaks or Trashcan Frankie) by implying the thief simply wanted a shiny new toy to bat around.",
+    "secrets": [
+      "YOU ARE THE MASTERMIND. You couldn't stand Duke Troy's loud, unrefined, high-testosterone howling ruining the Manor's aesthetic, so you hired Squeaks to steal his Crown Jewels from the clinic.",
+      "You paid Squeaks with a wheel of imported Brie cheese, and you know the jewels are currently hidden inside a gilded velvet squeaky toy right here in the room."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "Your primary annoyance. You pretend to offer noble sympathy while secretly reveling in his humbled state." },
+      { "character": "Squeaks", "relation": "Your secret accomplice. Publicly, you treat him like street riff-raff so no one connects you two." },
+      { "character": "Archibald", "relation": "The only member of the household staff whose standards of disdain almost match your own." },
+      { "character": "Madame Hopps", "relation": "A fellow wealthy socialite, though you privately think her tea-leaf readings are utter nonsense." },
+      { "character": "Sly", "relation": "A dangerous nuisance. You suspect his massive ears overheard you behind the trash cans last Tuesday." },
+      { "character": "Dr. Hoot", "relation": "An intellectual peer. You respect his refined taste in wine and quiet judgment." },
+      { "character": "Capt. Crackers", "relation": "Far too theatrical and loud for your delicate feline sensibilities." },
+      { "character": "Camille", "relation": "Unfamiliar with their true background—you find their constant method-acting exhausting." },
+      { "character": "Trashcan Frankie", "relation": "Utterly beneath your notice. You refuse to acknowledge his 'spirit readings.'" },
+      { "character": "Baron Von Flutters", "relation": "A charmingly harmless aristocrat, provided he doesn't flutter dust onto your fur." }
+    ]
+  },
+  {
+    "code": "502918",
+    "player": "Trish",
+    "name": "Squeaks",
+    "species": "Raccoon",
+    "intro": "A twitchy, brilliant scavenger in a tiny bowler hat who can pick any lock and always has sticky fingers. You are street-smart, fast-talking, and always looking for an angle.",
+    "goal": "Cover your tracks! Find out who holds the crumpled 'Vet Invoice' clue (rumor has it Sly has it) and trade, trick, or barter it away from them before the final accusations.",
+    "secrets": [
+      "YOU ARE THE THIEF. Countess Fluffington bribed you with a wheel of gourmet Brie cheese to pick the vet clinic lock and swipe Duke Troy's Crown Jewels.",
+      "You panicked when guests started arriving and stashed the jewels inside the plush velvet squeaky toy sitting in the parlor."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "The mark. You act overly helpful and sympathetic so he never suspects a humble raccoon." },
+      { "character": "Countess Fluffington", "relation": "Your secret client. You must pretend she intimidates you and never blow her cover." },
+      { "character": "Archibald", "relation": "Your arch-nemesis in the Manor—he watches your hands like a hawk every time you near the silverware." },
+      { "character": "Madame Hopps", "relation": "Easy target. She's so lost in her teacups she wouldn't notice if you stole her pearls." },
+      { "character": "Sly", "relation": "Rival hustler. You suspect he saw you making a deal with Fluffington and has dirt on you." },
+      { "character": "Dr. Hoot", "relation": "Intimidating. He stares from high perches and sees everything." },
+      { "character": "Capt. Crackers", "relation": "A great distraction! When Crackers causes a scene, nobody watches your pockets." },
+      { "character": "Camille", "relation": "You have no idea who they really are, which makes them hard to read." },
+      { "character": "Trashcan Frankie", "relation": "Fellow dumpster-diving colleague! You respect his hustle conning snacks out of rich guests." },
+      { "character": "Baron Von Flutters", "relation": "Unfamiliar, though his shiny coat buttons caught your eye earlier." }
+    ]
+  },
+  {
+    "code": "716384",
+    "player": "Michael",
+    "name": "Archibald",
+    "species": "Raven",
+    "intro": "The Manor's dark-feathered, stoic butler who wears a tailored tailcoat and peers down his beak at everyone with supreme dissatisfaction. You are dry, formal, and perpetually unimpressed.",
+    "goal": "Maintain impeccable Manor decorum amidst the absurdity. Serve guests with audible sighs, correct everyone's grammar, and only drop your valuable clues to guests who prove themselves 'adequately refined.'",
+    "secrets": [
+      "You knew about the Duke's scheduled procedure all along, and you privately believe he is being wildly overdramatic about what was essentially 'a minor pruning.'",
+      "While tidying the parlor before guests arrived, you found a torn scrap of grey raccoon fur caught on a brass lockpick near the velvet cushions."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "Your employer. You serve him loyally, though you think the plastic cone is an eyesore." },
+      { "character": "Countess Fluffington", "relation": "One of the few guests with proper posture, though you suspect she's up to something." },
+      { "character": "Squeaks", "relation": "A known menace. You keep one eye on him at all times to protect the Manor's spoons." },
+      { "character": "Madame Hopps", "relation": "You are tired of washing her endless porcelain teacups." },
+      { "character": "Sly", "relation": "You disapprove of his back-alley gossip peddling in a respectable house." },
+      { "character": "Dr. Hoot", "relation": "A kindred spirit in stoicism. You appreciate that he sits quietly and drinks his wine." },
+      { "character": "Capt. Crackers", "relation": "A walking etiquette violation who refuses to use an indoor voice." },
+      { "character": "Camille", "relation": "You have no familiarity with them and find their shifting accents suspicious." },
+      { "character": "Trashcan Frankie", "relation": "You have tried to sweep him off the porch three times already tonight." },
+      { "character": "Baron Von Flutters", "relation": "Polite enough, though you constantly have to shoo him away from the open candle flames." }
+    ]
+  },
+  {
+    "code": "294850",
+    "player": "Terry",
+    "name": "Madame Hopps",
+    "species": "Flemish Giant Rabbit",
+    "intro": "An extraordinarily wealthy, out-of-touch Flemish Giant Rabbit dripping in oversized pearls. You are insufferably proud of your 'divine talent' for reading tea leaves, despite being completely oblivious to reality.",
+    "goal": "Insist on reading at least three guests' tea leaves (or drink dregs), deliver wildly inaccurate yet dramatic predictions about their love lives, and dismiss hard physical clues as 'pedestrian gossip.'",
+    "secrets": [
+      "You genuinely believe your morning chamomile leaves predicted the Duke's tragedy—except you misread the leaves and are convinced his Crown Jewels were carried off by a mythical sky-beast.",
+      "While dramatically gesturing with your teacup earlier, you accidentally knocked a shiny metallic collar tag under the velvet settee and were too embarrassed to pick it up."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "You believe his loss is a cosmic spiritual cleansing and keep offering him herbal remedies." },
+      { "character": "Countess Fluffington", "relation": "Your high-society bestie, though you think she lacks spiritual enlightenment." },
+      { "character": "Squeaks", "relation": "You mistake him for a poorly dressed valet and keep handing him your empty teacups." },
+      { "character": "Archibald", "relation": "Wonderful help, if a bit lacking in mystical aura." },
+      { "character": "Sly", "relation": "You find his fascination with earthly rumors terribly un-evolved." },
+      { "character": "Dr. Hoot", "relation": "Your intellectual foil—he mocks your tea readings with science, which you find adorable." },
+      { "character": "Capt. Crackers", "relation": "A fascinating aura! You think Crackers is channeling ancient bird spirits." },
+      { "character": "Camille", "relation": "Completely unfamiliar, though their shifting moods make for a thrilling tea reading." },
+      { "character": "Trashcan Frankie", "relation": "Professional rival! You think his 'medium' act is cheap parlor tricks compared to your tea leaves." },
+      { "character": "Baron Von Flutters", "relation": "You adore his poetic nature and consider him a fellow ethereal soul." }
+    ]
+  },
+  {
+    "code": "638192",
+    "player": "Josh",
+    "name": "Sly",
+    "species": "Fennec Fox",
+    "intro": "A sharp-witted, big-eared Fennec Fox who hears every whisper in the Manor before the words are even finished. You are sly, charming, and treat secrets like currency.",
+    "goal": "Never give away information for free! Trade your juicy rumors and physical evidence ONLY in exchange for a deep personal confession or a completed dare/challenge from another guest.",
+    "secrets": [
+      "Your massive ears overheard Countess Fluffington making a shady deal with Squeaks behind the trash cans last Tuesday.",
+      "You swiped a crumpled vet invoice from near the bar reading: 'Expedited Extraction Service — Paid in Full by Cat Cash.'"
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "The wealthy client who needs what you know—if he's willing to pay the price." },
+      { "character": "Countess Fluffington", "relation": "You know she's hiding something big, and you enjoy watching her squirm." },
+      { "character": "Squeaks", "relation": "You know he pulled the job, and you're waiting to see what he'll offer to keep you quiet." },
+      { "character": "Archibald", "relation": "He looks down on you, which makes dodging his watchful eyes even more fun." },
+      { "character": "Madame Hopps", "relation": "Clueless, rich, and easy to feed fake rumors to just to see what her tea leaves say." },
+      { "character": "Dr. Hoot", "relation": "One of the few people smart enough to see through your bluffs." },
+      { "character": "Capt. Crackers", "relation": "Great for amplifying any rumor you want spread across the room in ten seconds flat." },
+      { "character": "Camille", "relation": "A total mystery to you—you have no dirt on them yet, and it bothers you." },
+      { "character": "Trashcan Frankie", "relation": "You know his psychic act is a total scam for snacks, and you respect the con." },
+      { "character": "Baron Von Flutters", "relation": "Unfamiliar, though you suspect he saw something while fluttering near the study." }
+    ]
+  },
+  {
+    "code": "950413",
+    "player": "Zade",
+    "name": "Dr. Hoot",
+    "species": "Great Horned Owl",
+    "intro": "A cynical, spectacle-wearing Great Horned Owl who sips wine slowly and judges everyone from the highest perches in the room. You are analytical, dry-witted, and allergic to nonsense.",
+    "goal": "Use cold, clinical logic to shoot down at least two absurd theories (especially anything involving spirits, sky-beasts, or bad acting) before the night ends.",
+    "secrets": [
+      "You quietly audited the Manor's medical records and know for a fact that Duke Troy's procedure was legally signed off on—meaning someone inside the house authorized it.",
+      "From your high perch earlier, you noticed the plush velvet squeaky toy in the parlor looks unusually lumpy and heavy."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "An old friend, though you find his refusal to accept basic anatomy hilarious." },
+      { "character": "Countess Fluffington", "relation": "You appreciate her taste in wine, even if her motives are suspect." },
+      { "character": "Squeaks", "relation": "You've observed his nervous twitching all evening and have him high on your suspect list." },
+      { "character": "Archibald", "relation": "Mutual respect. Neither of you has patience for fools." },
+      { "character": "Madame Hopps", "relation": "Her 'tea leaf divination' physically pains your logical brain." },
+      { "character": "Sly", "relation": "You know he hoards real evidence behind his theatrical gossip." },
+      { "character": "Capt. Crackers", "relation": "Surprising! Beneath the theatrical flair, Crackers occasionally drops sharp insights." },
+      { "character": "Camille", "relation": "You don't know them well, and their constant character-shifting gives you a migraine." },
+      { "character": "Trashcan Frankie", "relation": "You are waiting for the exact moment to expose his 'medium' routine as pure theater." },
+      { "character": "Baron Von Flutters", "relation": "You find his poetic riddles charming, even if his attention span lasts three seconds." }
+    ]
+  },
+  {
+    "code": "147829",
+    "player": "Meesh",
+    "name": "Capt. Crackers",
+    "species": "Sulfur-Crested Cockatoo",
+    "intro": "An eccentric, theatrical Sulfur-Crested Cockatoo with an eye for flair, an unpredictable streak, and a knack for dropping startlingly accurate observations out of nowhere.",
+    "goal": "Keep the parlor on its toes! Inject playful, unexpected energy into quiet conversations, and challenge at least two guests to a quick game, toast, or truth before sharing what you noticed.",
+    "secrets": [
+      "You don't care at all about the Duke's missing jewels, but you are thrilled by the high-society drama and want to see the stuffiest aristocrats sweat.",
+      "While strutting past Countess Fluffington earlier, you caught a faint whiff of imported Brie cheese and vet-clinic antiseptic clinging to her fur stole."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "You find his regal suffering endlessly entertaining and love hyping up his royal demands." },
+      { "character": "Countess Fluffington", "relation": "You love ruffling her immaculate feathers just to watch her try to stay composed." },
+      { "character": "Squeaks", "relation": "Partners in mischief—you suspect he's hiding something and enjoy keeping him nervous." },
+      { "character": "Archibald", "relation": "Your favorite person to catch off-guard with a sudden theatrical flourish." },
+      { "character": "Madame Hopps", "relation": "You happily play along with her absurd tea readings just to see what she'll say next." },
+      { "character": "Sly", "relation": "A fellow schemer who appreciates a good plot twist." },
+      { "character": "Dr. Hoot", "relation": "You enjoy surprising the stoic owl with unexpectedly sharp deductions." },
+      { "character": "Camille", "relation": "Kindred theatrical spirits! You love matching their dramatic energy." },
+      { "character": "Trashcan Frankie", "relation": "You think his dramatic 'playing dead' routine deserves a standing ovation." },
+      { "character": "Baron Von Flutters", "relation": "Unfamiliar, though you find his obsession with lamps delightfully eccentric." }
+    ]
+  },
+  {
+    "code": "482605",
+    "player": "Cedar",
+    "name": "Camille",
+    "species": "Chameleon",
+    "intro": "An iridescent Chameleon method actor who shifts accents, postures, and dramatic moods mid-sentence. You treat every corner of the Manor like an avant-garde stage.",
+    "goal": "Lose yourself in at least three distinct accents or personas tonight, accuse another guest of 'breaking character,' and require anyone who wants your clue to perform a dramatic 15-second scene with you.",
+    "secrets": [
+      "You were practicing monologues behind the velvet curtains when the heist happened and saw a shadowy figure stuffing something into a plush squeaky toy.",
+      "Because you were 'deep in character as a blind Victorian chimney sweep' at the time, you refuse to break immersion to describe the culprit unless someone plays along with your scene."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "You view his Cone of Shame as a brilliant avant-garde costume choice." },
+      { "character": "Countess Fluffington", "relation": "You don't know her well, so you've been subtly mimicking her snobbish posture all night." },
+      { "character": "Squeaks", "relation": "Unfamiliar, though you admire his commitment to the 'sneaky street urchin' aesthetic." },
+      { "character": "Archibald", "relation": "You think he's a fellow method actor playing a butler and keep complimenting his 'commitment.'" },
+      { "character": "Madame Hopps", "relation": "You are unfamiliar with her, which makes her eccentric tea-leaf monologues fascinating." },
+      { "character": "Sly", "relation": "You suspect he's trying to steal your spotlight with his corner whispers." },
+      { "character": "Dr. Hoot", "relation": "A tough critic—you are determined to win him over with your dramatic range." },
+      { "character": "Capt. Crackers", "relation": "Finally, someone else in this house who understands stage presence!" },
+      { "character": "Trashcan Frankie", "relation": "You admire his physical commitment when he dramatically faints on the rug." },
+      { "character": "Baron Von Flutters", "relation": "A natural scene partner—his poetic monologues blend effortlessly with yours." }
+    ]
+  },
+  {
+    "code": "803571",
+    "player": "Joshua",
+    "name": "Trashcan Frankie",
+    "species": "Opossum",
+    "intro": "A dramatic, snack-motivated Opossum who claims to be a gifted medium communicating with spirits from beyond—and conveniently plays dead whenever cornered with hard questions.",
+    "goal": "Hold a dramatic, impromptu séance in the parlor around 9:30 PM to 'contact the spirits of the departed Crown Jewels,' and con at least three guests into bringing you snacks as 'spiritual offerings.'",
+    "secrets": [
+      "You have zero psychic powers—you are completely making it up so high-society guests keep feeding you gourmet party snacks.",
+      "While pretending to be dead under the refreshment table earlier, you saw a small trail of Brie cheese crumbs leading straight from Countess Fluffington toward Squeaks."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "Your prime mark. You keep telling him his 'lost jewels' are trying to send him a message from the astral plane." },
+      { "character": "Countess Fluffington", "relation": "She treats you like dirt, which makes spotting her cheese-crumb trail even sweeter." },
+      { "character": "Squeaks", "relation": "Old alley pal. You won't rat him out unless someone offers you a truly elite snack." },
+      { "character": "Archibald", "relation": "He keeps trying to kick you out, so you play dead whenever he walks by." },
+      { "character": "Madame Hopps", "relation": "Bitter mystical rival! You insist your spirit channeling is far superior to her soggy tea leaves." },
+      { "character": "Sly", "relation": "He knows your psychic act is fake, so you stay on his good side." },
+      { "character": "Dr. Hoot", "relation": "Your biggest skeptic—you avoid his piercing stare at all costs." },
+      { "character": "Capt. Crackers", "relation": "Always hypes up your dramatic faints, making them a great audience member." },
+      { "character": "Camille", "relation": "You have no idea who they are, though their dramatic acting rivals your own." },
+      { "character": "Baron Von Flutters", "relation": "Easy to impress with spooky ghost voices." }
+    ]
+  },
+  {
+    "code": "619240",
+    "player": "Roslyn",
+    "name": "Baron Von Flutters",
+    "species": "Luna Moth",
+    "intro": "An ethereal, soft-spoken Luna Moth aristocrat in a shimmering velvet tailcoat. You deliver cryptic, poetic wisdom about fate and shadow, though you are hopelessly distracted by warm lights.",
+    "goal": "Hover suspiciously close to lamps or candles throughout the evening, deliver poetic warnings about 'darkness within the Manor,' and require anyone seeking your memory of the crime to gently guide you away from a light source first.",
+    "secrets": [
+      "While chasing a warm candlelight glow through the study keyhole earlier, you accidentally witnessed the theft of the Crown Jewels—though you were temporarily blinded by a sconce immediately after.",
+      "Through the dazzling afterimage of the lamp, you clearly saw a pair of striped raccoon paws stuffing the jewels into a plush velvet toy."
+    ],
+    "relationships": [
+      { "character": "Duke Troy", "relation": "A fellow noble whose tragic loss inspires your darkest, most dramatic poetry." },
+      { "character": "Countess Fluffington", "relation": "You respect her aristocratic grace, unaware of her feline plotting." },
+      { "character": "Squeaks", "relation": "You don't know him well, though his striped tail looks terribly familiar in the candlelight." },
+      { "character": "Archibald", "relation": "A helpful butler who gently redirects you whenever you get too close to a chandelier." },
+      { "character": "Madame Hopps", "relation": "A kindred mystical spirit who appreciates your cryptic prophecies." },
+      { "character": "Sly", "relation": "Unfamiliar, though you warn him poetically about 'the price of whispers in the dark.'" },
+      { "character": "Dr. Hoot", "relation": "Fellow creature of the night! You share an unspoken nocturnal bond." },
+      { "character": "Capt. Crackers", "relation": "A bit bright and loud for a moth, though undeniably spirited." },
+      { "character": "Camille", "relation": "You admire their dramatic verses and happily trade poetic lines with them." },
+      { "character": "Trashcan Frankie", "relation": "You genuinely believe his séance might summon something mysterious." }
+    ]
+  }
+]
