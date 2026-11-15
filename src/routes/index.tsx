@@ -77,6 +77,17 @@ function Gate({ onUnlock }: { onUnlock: (c: Character) => void }) {
         alt="Guests of the Manor gathered around the Duke's empty velvet cushion"
         className="ornate-frame w-56 rounded-sm flicker sm:w-64"
       />
+      <p className="ornate-frame rounded-sm bg-burgundy/60 p-6 text-center text-base leading-relaxed text-foreground/90 sm:p-7">
+        Welcome to the Manor, esteemed guests—and prepare to defend your dignity. Tonight, you are stepping into
+        the paws, feathers, and scales of high-society creatures gathered to solve a most scandalous crime: the
+        theft of Duke Troy’s prized Crown Jewels while he lay incapacitated under the apothecary's ether. Unlock
+        your confidential dossier using your 6-digit access code to review your public persona, secret motives,
+        personal goals, and connections around the room—and guard those secrets with your life! Throughout the
+        evening, mingle, whisper in corners, barter rumors, and complete playful dares or challenges to pry clues
+        out of your fellow guests while advancing your own hidden agenda. There are no dice or turns—just sharp
+        wit, questionable alliances, and outrageous acting—culminating in a final circle of accusations where we
+        unmask the culprit and restore the Duke’s royal lineage.
+      </p>
       <form onSubmit={submit} className="ornate-frame w-full rounded-sm bg-burgundy/80 p-6 text-center sm:p-8">
         <label htmlFor="code" className="font-display text-sm uppercase tracking-[0.2em] text-gold-soft">
           Enter Your Confidential 6-Digit Manor Access Code
