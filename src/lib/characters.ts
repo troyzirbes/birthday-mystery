@@ -33,7 +33,7 @@ export const portraits: Record<string, string> = {
   Sly: sly,
   "Dr. Hoot": hoot,
   "Capt. Crackers": crackers,
-  Camille: camille,
+  "Chama Leon": camille,
   "Trashcan Frankie": frankie,
   "Baron Von Flutters": flutters,
 };

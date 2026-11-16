@@ -40,7 +40,7 @@
         "relation": "An unpredictable wild card whose theatrical outbursts give you a headache beneath your plastic funnel."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "Confusing houseguest. You aren't entirely sure which accent or persona is their real one."
       },
       {
@@ -94,7 +94,7 @@
         "relation": "Far too theatrical and loud for your delicate feline sensibilities."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "Unfamiliar with their true background—you find their constant method-acting exhausting."
       },
       {
@@ -148,7 +148,7 @@
         "relation": "A great distraction! When Crackers causes a scene, nobody watches your pockets."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "You have no idea who they really are, which makes them hard to read."
       },
       {
@@ -202,7 +202,7 @@
         "relation": "A walking etiquette violation who refuses to use an indoor voice."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "You have no familiarity with them and find their shifting accents suspicious."
       },
       {
@@ -256,7 +256,7 @@
         "relation": "A fascinating aura! You think Crackers is channeling ancient bird spirits."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "Completely unfamiliar, though their shifting moods make for a thrilling tea reading."
       },
       {
@@ -310,7 +310,7 @@
         "relation": "Great for amplifying any rumor you want spread across the room in ten seconds flat."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "A total mystery to you—you have no dirt on them yet, and it bothers you."
       },
       {
@@ -364,7 +364,7 @@
         "relation": "Surprising! Beneath the theatrical flair, Crackers occasionally drops sharp insights."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "You don't know them well, and their constant character-shifting gives you a migraine."
       },
       {
@@ -418,7 +418,7 @@
         "relation": "You enjoy surprising the stoic owl with unexpectedly sharp deductions."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "Kindred theatrical spirits! You love matching their dramatic energy."
       },
       {
@@ -434,7 +434,7 @@
   {
     "code": "482605",
     "player": "Cedar",
-    "name": "Camille",
+    "name": "Chama Leon",
     "species": "Chameleon",
     "intro": "An iridescent Chameleon method actor who shifts accents, postures, and dramatic moods mid-sentence. You treat every corner of the Manor like an avant-garde stage.",
     "goal": "Lose yourself in at least three distinct accents or personas tonight, accuse another guest of 'breaking character,' and require anyone who wants your clue to perform a dramatic 15-second scene with you.",
@@ -530,7 +530,7 @@
         "relation": "Always hypes up your dramatic faints, making them a great audience member."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "You have no idea who they are, though their dramatic acting rivals your own."
       },
       {
@@ -584,7 +584,7 @@
         "relation": "A bit bright and loud for a moth's delicate senses, though undeniably spirited."
       },
       {
-        "character": "Camille",
+        "character": "Chama Leon",
         "relation": "You admire their dramatic verses and happily trade poetic lines with them."
       },
       {
